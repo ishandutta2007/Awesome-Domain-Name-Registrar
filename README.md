@@ -52,73 +52,73 @@ The global **Domain Name Registrar** market is valued at approximately **$2.56B�
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Pi-hole](https://github.com/pi-hole/pi-hole)** [![GitHub stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
+- **[Pi-hole](https://github.com/pi-hole/pi-hole)** [![GitHub_Stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
   Network-wide DNS sinkhole and local recursive/forwarding DNS management platform protecting networks from unwanted domains and trackers.
 
-- **[acme.sh](https://github.com/acmesh-official/acme.sh)** [![GitHub stars](https://img.shields.io/github/stars/acmesh-official/acme.sh?style=social&color=white)](https://github.com/acmesh-official/acme.sh/stargazers)  
+- **[acme.sh](https://github.com/acmesh-official/acme.sh)** [![GitHub_Stars](https://img.shields.io/github/stars/acmesh-official/acme.sh?style=social&color=white)](https://github.com/acmesh-official/acme.sh/stargazers)  
   Pure Unix shell ACME client supporting 150+ domain registrar DNS APIs for automated `DNS-01` wildcard TLS certificate issuance and renewal.
 
-- **[AdGuard Home](https://github.com/AdguardTeam/AdGuardHome)** [![GitHub stars](https://img.shields.io/github/stars/AdguardTeam/AdGuardHome?style=social&color=white)](https://github.com/AdguardTeam/AdGuardHome/stargazers)  
+- **[AdGuard Home](https://github.com/AdguardTeam/AdGuardHome)** [![GitHub_Stars](https://img.shields.io/github/stars/AdguardTeam/AdGuardHome?style=social&color=white)](https://github.com/AdguardTeam/AdGuardHome/stargazers)  
   Network-wide open-source DNS server with DNS-over-HTTPS, DNS-over-TLS, custom filtering rules, and local domain rewrites.
 
-- **[Certbot](https://github.com/certbot/certbot)** [![GitHub stars](https://img.shields.io/github/stars/certbot/certbot?style=social&color=white)](https://github.com/certbot/certbot/stargazers)  
+- **[Certbot](https://github.com/certbot/certbot)** [![GitHub_Stars](https://img.shields.io/github/stars/certbot/certbot?style=social&color=white)](https://github.com/certbot/certbot/stargazers)  
   EFF's flagship open-source ACME client with official DNS plugins for automating domain-validated TLS certificates across major registrars.
 
-- **[Subfinder (ProjectDiscovery)](https://github.com/projectdiscovery/subfinder)** [![GitHub stars](https://img.shields.io/github/stars/projectdiscovery/subfinder?style=social&color=white)](https://github.com/projectdiscovery/subfinder/stargazers)  
+- **[Subfinder (ProjectDiscovery)](https://github.com/projectdiscovery/subfinder)** [![GitHub_Stars](https://img.shields.io/github/stars/projectdiscovery/subfinder?style=social&color=white)](https://github.com/projectdiscovery/subfinder/stargazers)  
   Fast, passive open-source subdomain discovery tool for auditing an organization's external domain footprint.
 
-- **[CoreDNS](https://github.com/coredns/coredns)** [![GitHub stars](https://img.shields.io/github/stars/coredns/coredns?style=social&color=white)](https://github.com/coredns/coredns/stargazers)  
+- **[CoreDNS](https://github.com/coredns/coredns)** [![GitHub_Stars](https://img.shields.io/github/stars/coredns/coredns?style=social&color=white)](https://github.com/coredns/coredns/stargazers)  
   CNCF graduated open-source cloud-native DNS server written in Go featuring a modular plugin chain for dynamic service discovery, split-horizon DNS, and etcd/Kubernetes backends.
 
-- **[cert-manager](https://github.com/cert-manager/cert-manager)** [![GitHub stars](https://img.shields.io/github/stars/cert-manager/cert-manager?style=social&color=white)](https://github.com/cert-manager/cert-manager/stargazers)  
+- **[cert-manager](https://github.com/cert-manager/cert-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/cert-manager/cert-manager?style=social&color=white)](https://github.com/cert-manager/cert-manager/stargazers)  
   CNCF graduated open-source X.509 certificate controller automating ACME `DNS-01` domain validation challenges directly against registrar DNS APIs.
 
-- **[Technitium DNS Server](https://github.com/TechnitiumSoftware/DnsServer)** [![GitHub stars](https://img.shields.io/github/stars/TechnitiumSoftware/DnsServer?style=social&color=white)](https://github.com/TechnitiumSoftware/DnsServer/stargazers)  
+- **[Technitium DNS Server](https://github.com/TechnitiumSoftware/DnsServer)** [![GitHub_Stars](https://img.shields.io/github/stars/TechnitiumSoftware/DnsServer?style=social&color=white)](https://github.com/TechnitiumSoftware/DnsServer/stargazers)  
   Full-featured open-source authoritative and recursive DNS server with an intuitive web console, clustering, primary/secondary zone transfers, and automated DNSSEC.
 
-- **[ExternalDNS (Kubernetes SIGs)](https://github.com/kubernetes-sigs/external-dns)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes-sigs/external-dns?style=social&color=white)](https://github.com/kubernetes-sigs/external-dns/stargazers)  
+- **[ExternalDNS (Kubernetes SIGs)](https://github.com/kubernetes-sigs/external-dns)** [![GitHub_Stars](https://img.shields.io/github/stars/kubernetes-sigs/external-dns?style=social&color=white)](https://github.com/kubernetes-sigs/external-dns/stargazers)  
   CNCF open-source controller that synchronizes exposed Kubernetes Services and Ingresses automatically with external domain registrars and DNS providers.
 
-- **[dnstwist](https://github.com/elceef/dnstwist)** [![GitHub stars](https://img.shields.io/github/stars/elceef/dnstwist?style=social&color=white)](https://github.com/elceef/dnstwist/stargazers)  
+- **[dnstwist](https://github.com/elceef/dnstwist)** [![GitHub_Stars](https://img.shields.io/github/stars/elceef/dnstwist?style=social&color=white)](https://github.com/elceef/dnstwist/stargazers)  
   Open-source domain name permutation engine for detecting typosquatting, phishing domains, and brand impersonation across newly registered domains.
 
-- **[PowerDNS Authoritative Server (`PowerDNS/pdns`)](https://github.com/PowerDNS/pdns)** [![GitHub stars](https://img.shields.io/github/stars/PowerDNS/pdns?style=social&color=white)](https://github.com/PowerDNS/pdns/stargazers)  
+- **[PowerDNS Authoritative Server (`PowerDNS/pdns`)](https://github.com/PowerDNS/pdns)** [![GitHub_Stars](https://img.shields.io/github/stars/PowerDNS/pdns?style=social&color=white)](https://github.com/PowerDNS/pdns/stargazers)  
   Leading open-source authoritative DNS server supporting REST API zone provisioning, live DNSSEC signing, and SQL/LMDB backends—widely used by registrars to host customer DNS.
 
-- **[DNSControl (Stack Exchange)](https://github.com/StackExchange/dnscontrol)** [![GitHub stars](https://img.shields.io/github/stars/StackExchange/dnscontrol?style=social&color=white)](https://github.com/StackExchange/dnscontrol/stargazers)  
+- **[DNSControl (Stack Exchange)](https://github.com/StackExchange/dnscontrol)** [![GitHub_Stars](https://img.shields.io/github/stars/StackExchange/dnscontrol?style=social&color=white)](https://github.com/StackExchange/dnscontrol/stargazers)  
   Opinionated open-source Domain Specific Language (DSL) and CLI for version-controlling DNS records and registrar nameserver configurations across Namecheap, Porkbun, Route 53, Cloudflare, and Gandi.
 
-- **[OctoDNS (GitHub)](https://github.com/octodns/octodns)** [![GitHub stars](https://img.shields.io/github/stars/octodns/octodns?style=social&color=white)](https://github.com/octodns/octodns/stargazers)  
+- **[OctoDNS (GitHub)](https://github.com/octodns/octodns)** [![GitHub_Stars](https://img.shields.io/github/stars/octodns/octodns?style=social&color=white)](https://github.com/octodns/octodns/stargazers)  
   Open-source "DNS as Code" synchronization framework allowing infrastructure teams to manage multi-registrar DNS zones declaratively in Git with automated CI/CD rollouts.
 
-- **[PowerDNS-Admin](https://github.com/PowerDNS-Admin/PowerDNS-Admin)** [![GitHub stars](https://img.shields.io/github/stars/PowerDNS-Admin/PowerDNS-Admin?style=social&color=white)](https://github.com/PowerDNS-Admin/PowerDNS-Admin/stargazers)  
+- **[PowerDNS-Admin](https://github.com/PowerDNS-Admin/PowerDNS-Admin)** [![GitHub_Stars](https://img.shields.io/github/stars/PowerDNS-Admin/PowerDNS-Admin?style=social&color=white)](https://github.com/PowerDNS-Admin/PowerDNS-Admin/stargazers)  
   Feature-rich open-source web control panel for PowerDNS providing multi-user RBAC, domain templates, activity logs, and self-service customer DNS management.
 
-- **[Nomulus (Google Cloud Registry Engine)](https://github.com/google/nomulus)** [![GitHub stars](https://img.shields.io/github/stars/google/nomulus?style=social&color=white)](https://github.com/google/nomulus/stargazers)  
+- **[Nomulus (Google Cloud Registry Engine)](https://github.com/google/nomulus)** [![GitHub_Stars](https://img.shields.io/github/stars/google/nomulus?style=social&color=white)](https://github.com/google/nomulus/stargazers)  
   Flagship open-source, scalable Top-Level Domain (TLD) registry platform developed by Google implementing RFC-compliant EPP (Extensible Provisioning Protocol), RDAP, billing, and DNS queue pipelines.
 
-- **[FOSSBilling](https://github.com/FOSSBilling/FOSSBilling)** [![GitHub stars](https://img.shields.io/github/stars/FOSSBilling/FOSSBilling?style=social&color=white)](https://github.com/FOSSBilling/FOSSBilling/stargazers)  
+- **[FOSSBilling](https://github.com/FOSSBilling/FOSSBilling)** [![GitHub_Stars](https://img.shields.io/github/stars/FOSSBilling/FOSSBilling?style=social&color=white)](https://github.com/FOSSBilling/FOSSBilling/stargazers)  
   Free, open-source hosting and domain registrar billing automation platform supporting domain registration modules, invoicing, and client portals.
 
-- **[Domain Locker](https://github.com/Lissy93/domain-locker)** [![GitHub stars](https://img.shields.io/github/stars/Lissy93/domain-locker?style=social&color=white)](https://github.com/Lissy93/domain-locker/stargazers)  
+- **[Domain Locker](https://github.com/Lissy93/domain-locker)** [![GitHub_Stars](https://img.shields.io/github/stars/Lissy93/domain-locker?style=social&color=white)](https://github.com/Lissy93/domain-locker/stargazers)  
   Modern, self-hosted open-source domain portfolio tracker and monitoring dashboard tracking expiration dates, DNS records, SSL status, and registrar metadata.
 
-- **[BIND 9 (ISC)](https://github.com/isc-projects/bind9)** [![GitHub stars](https://img.shields.io/github/stars/isc-projects/bind9?style=social&color=white)](https://github.com/isc-projects/bind9/stargazers)  
+- **[BIND 9 (ISC)](https://github.com/isc-projects/bind9)** [![GitHub_Stars](https://img.shields.io/github/stars/isc-projects/bind9?style=social&color=white)](https://github.com/isc-projects/bind9/stargazers)  
   Pioneering open-source DNS server suite providing authoritative name resolution, dynamic updates (`nsupdate`), RPZ policy zones, and automated `dnssec-policy` signing.
 
-- **[DomainMOD](https://github.com/domainmod/domainmod)** [![GitHub stars](https://img.shields.io/github/stars/domainmod/domainmod?style=social&color=white)](https://github.com/domainmod/domainmod/stargazers)  
+- **[DomainMOD](https://github.com/domainmod/domainmod)** [![GitHub_Stars](https://img.shields.io/github/stars/domainmod/domainmod?style=social&color=white)](https://github.com/domainmod/domainmod/stargazers)  
   Self-hosted open-source application written in PHP and MySQL for tracking large domain name portfolios, registrar accounts, SSL certificates, renewal costs, and expiration alerts.
 
-- **[NLnet Labs NSD (Name Server Daemon)](https://github.com/NLnetLabs/nsd)** [![GitHub stars](https://img.shields.io/github/stars/NLnetLabs/nsd?style=social&color=white)](https://github.com/NLnetLabs/nsd/stargazers)  
+- **[NLnet Labs NSD (Name Server Daemon)](https://github.com/NLnetLabs/nsd)** [![GitHub_Stars](https://img.shields.io/github/stars/NLnetLabs/nsd?style=social&color=white)](https://github.com/NLnetLabs/nsd/stargazers)  
   Ultra-fast, security-hardened authoritative-only open-source DNS server trusted by root and TLD registries worldwide for serving signed zones.
 
-- **[Zonemaster](https://github.com/zonemaster/zonemaster)** [![GitHub stars](https://img.shields.io/github/stars/zonemaster/zonemaster?style=social&color=white)](https://github.com/zonemaster/zonemaster/stargazers)  
+- **[Zonemaster](https://github.com/zonemaster/zonemaster)** [![GitHub_Stars](https://img.shields.io/github/stars/zonemaster/zonemaster?style=social&color=white)](https://github.com/zonemaster/zonemaster/stargazers)  
   Open-source DNS delegation, nameserver health, and DNSSEC validation testing suite maintained by AFNIC and The Swedish Internet Foundation.
 
-- **[OpenRDAP (`openrdap/rdap`)](https://github.com/openrdap/rdap)** [![GitHub stars](https://img.shields.io/github/stars/openrdap/rdap?style=social&color=white)](https://github.com/openrdap/rdap/stargazers)  
+- **[OpenRDAP (`openrdap/rdap`)](https://github.com/openrdap/rdap)** [![GitHub_Stars](https://img.shields.io/github/stars/openrdap/rdap?style=social&color=white)](https://github.com/openrdap/rdap/stargazers)  
   Open-source Go command-line client and library implementing the Registration Data Access Protocol (RDAP), the modern JSON/HTTP successor to legacy WHOIS.
 
-- **[Knot DNS](https://github.com/CZ-NIC/knot)** [![GitHub stars](https://img.shields.io/github/stars/CZ-NIC/knot?style=social&color=white)](https://github.com/CZ-NIC/knot/stargazers)  
+- **[Knot DNS](https://github.com/CZ-NIC/knot)** [![GitHub_Stars](https://img.shields.io/github/stars/CZ-NIC/knot?style=social&color=white)](https://github.com/CZ-NIC/knot/stargazers)  
   High-performance, authoritative-only open-source DNS server built by CZ.NIC featuring automated DNSSEC signing, zero-downtime key rollovers, and high query throughput.
 
 ## 📈 Star History
