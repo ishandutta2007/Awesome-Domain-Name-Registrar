@@ -1,6 +1,6 @@
 # Awesome-Domain-Name-Registrar
 
-# Top Domain Name Registrar Ecosystem
+## Top Domain Name Registrar Ecosystem
 
 **Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
 *Focused on Domain Registration & Lifecycle Management, EPP Registry/Registrar Engines, DNS-as-Code, WHOIS/RDAP Clients & Authoritative DNS Servers*  
