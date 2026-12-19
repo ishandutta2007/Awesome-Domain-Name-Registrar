@@ -22,35 +22,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[Cloudflare Registrar](https://cloudflare.com)**  
-  At-cost wholesale domain registrar offering zero markup renewals, built-in WHOIS privacy, one-click DNSSEC, hardware security key lock protection, and seamless integration with Cloudflare's Anycast DNS.
-
-- **[GoDaddy](https://godaddy.com)**  
-  World's largest ICANN-accredited domain name registrar providing domain registration, aftermarket auctions, bulk portfolio management, DNS hosting, and reseller APIs.
-
-- **[Namecheap](https://namecheap.com)**  
-  Popular domain registrar and web services provider known for competitive pricing, free lifetime WHOIS privacy protection, straightforward DNS management, and API automation.
-
-- **[Porkbun](https://porkbun.com)**  
-  Developer-favorite ICANN-accredited registrar offering low-cost registrations/renewals across hundreds of TLDs, free WHOIS privacy, SSL certificates, DNSSEC, and a clean REST API.
-
-- **[Gandi](https://gandi.net)**  
-  Veteran European domain registrar and cloud provider supporting 750+ TLDs, automated DNSSEC, LiveDNS API, and corporate domain portfolio management.
-
-- **[Hover (Tucows)](https://hover.com)**  
-  Streamlined domain name registrar focused exclusively on clean, no-upsell domain registration, free WHOIS privacy, and simple email/DNS forwarding.
-
-- **[Amazon Route 53 Domains](https://amazon.com)**  
-  AWS-integrated domain registrar allowing teams to register, transfer, and renew domains directly within AWS IAM governance and automatically wire them to Route 53 hosted zones.
-
-- **[Squarespace Domains (formerly Google Domains)](https://squarespace.com)**  
-  Managed domain registrar platform integrating the migrated Google Domains portfolio with free WHOIS privacy, DNSSEC, and Cloud DNS forwarding.
-
-- **[Dynadot](https://dynadot.com)**  
-  ICANN-accredited domain registrar favored by domain investors and developers for its bulk management tools, domain aftermarket, API access, and transparent pricing.
-
-- **[Name.com](https://name.com)**  
-  ICANN-accredited domain registrar and developer-friendly domain API platform (part of Identity Digital) offering rapid domain search, automated provisioning, and DNS management.
+| Platform | Description | Starting Price | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare Registrar](https://cloudflare.com)** | At-cost wholesale domain registrar offering zero markup renewals, built-in WHOIS privacy, one-click DNSSEC, hardware security key lock protection, and seamless integration with Cloudflare's Anycast DNS. | **$11.17/yr** (`.com` at-cost registration & renewal, incl. $0.20 ICANN fee) | **Free forever DNS & security**: Free WHOIS privacy, DNSSEC, domain locking, Anycast DNS, and SSL; no free domain registration (must pay wholesale registry fee). |
+| **[GoDaddy](https://godaddy.com)** | World's largest ICANN-accredited domain name registrar providing domain registration, aftermarket auctions, bulk portfolio management, DNS hosting, and reseller APIs. | **$4.99–$9.99/yr** (`.com` 1st-year promo; renews at ~$21.99–$22.99/yr) | **1-year free domain with annual plan**: Free `.com` for 1st year when bundled with an annual hosting/email/builder plan; free WHOIS privacy & basic DNS forever. |
+| **[Namecheap](https://namecheap.com)** | Popular domain registrar and web services provider known for competitive pricing, free lifetime WHOIS privacy protection, straightforward DNS management, and API automation. | **$6.48–$12.08/yr** (`.com` 1st-year promo + $0.20 ICANN fee; renews at ~$19.98/yr) | **Free forever add-ons + 1-month email trial**: Free lifetime WHOIS privacy, BasicDNS, DNSSEC, URL/email forwarding; 1-month free Private Email trial; no free standalone domain. |
+| **[Porkbun](https://porkbun.com)** | Developer-favorite ICANN-accredited registrar offering low-cost registrations/renewals across hundreds of TLDs, free WHOIS privacy, SSL certificates, DNSSEC, and a clean REST API. | **$11.81/yr** (`.com` registration & renewal, incl. ICANN fee; `.xyz` from ~$2.04/yr) | **Free forever bundled features**: Free WHOIS privacy, Let's Encrypt SSL certificates, DNS management, URL/email forwarding, and domain locking; no free domain registration. |
+| **[Gandi](https://gandi.net)** | Veteran European domain registrar and cloud provider supporting 750+ TLDs, automated DNSSEC, LiveDNS API, and corporate domain portfolio management. | **~$15.00/yr** (`.com` 1st-year Tier A rate; renews at ~$45–$48/yr) | **Free domain with annual hosting**: Free domain included with qualifying annual web hosting plans; free LiveDNS (Anycast + DNSSEC), SSL, and WHOIS privacy; no free standalone domain. |
+| **[Hover (Tucows)](https://hover.com)** | Streamlined domain name registrar focused exclusively on clean, no-upsell domain registration, free WHOIS privacy, and simple email/DNS forwarding. | **$19.99/yr** (`.com` registration & renewal) | **Free forever privacy & forwarding**: Free WHOIS privacy, URL forwarding, and email forwarding with every domain; no free domain registration or trial. |
+| **[Amazon Route 53 Domains](https://amazon.com)** | AWS-integrated domain registrar allowing teams to register, transfer, and renew domains directly within AWS IAM governance and automatically wire them to Route 53 hosted zones. | **$16.00/yr** (`.com` registration, renewal, & transfer) + **$0.50/mo** per DNS Hosted Zone | **No free domain or hosted zone**: Full annual registration fee + $0.50/mo per hosted zone and $0.40/million DNS queries apply; free WHOIS privacy included. |
+| **[Squarespace Domains](https://squarespace.com)** | Managed domain registrar platform integrating the migrated Google Domains portfolio with free WHOIS privacy, DNSSEC, and Cloud DNS forwarding. | **$20.00/yr** (`.com` registration & renewal; other TLDs from $10–$20+/yr) | **1-year free domain with annual site plan**: 1st year free for 1 lowest-tier domain (incl. `.com`) with an annual Squarespace website plan; free WHOIS privacy & SSL forever. |
+| **[Dynadot](https://dynadot.com)** | ICANN-accredited domain registrar favored by domain investors and developers for its bulk management tools, domain aftermarket, API access, and transparent pricing. | **$11.62–$11.81/yr** (`.com` regular registration & renewal; promos from $8.99/yr) | **Free forever tools**: Free WHOIS privacy, DNS management, domain locking, and basic website builder with every domain; no free domain registration or trial. |
+| **[Name.com](https://name.com)** | ICANN-accredited domain registrar and developer-friendly domain API platform (part of Identity Digital) offering rapid domain search, automated provisioning, and DNS management. | **$14.19/yr** (`.com` standard + $0.20 ICANN fee; promos from ~$12.09/yr; renews at ~$22.19/yr) | **1-year free domain with hosting + free API tier**: Free 1st-year domain with annual web hosting; free developer API tier for availability checks/testing; no free standalone domain. |
 
 ## Open-Source GitHub Projects
 
